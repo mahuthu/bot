@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.log
+.DS_Store
+# Task artifacts
+task.md
+implementation_plan.md
+walkthrough.md

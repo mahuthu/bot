@@ -1,0 +1,9 @@
+services:
+  trading-bot:
+    build: .
+    container_name: binance-bot2
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - .:/app
